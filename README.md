@@ -8,7 +8,7 @@ Remote repository containing PlayStation 2 disc icon assets. So I can use it on 
 
 ## Progress Status (PS2)
 * **NTSC-U:** 1818 
-* **PAL (EU):** 234
+* **PAL (EU):** 1069
 * **NTSC-J (JP):** 1
 
 ## Progress Status (PS1)
