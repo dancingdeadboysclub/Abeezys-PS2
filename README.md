@@ -8,8 +8,8 @@ Remote repository containing PlayStation 2 disc icon assets.
 
 ## Progress Status (PS2)
 * **NTSC-U/C:** 1818 Games Listed
-* **PAL (EU):** 0%
-* **NTSC-J (JP):** 0%
+* **PAL (EU):** 0 Games Listed
+* **NTSC-J (JP):** 0 Games Listed
 
 ## Progress Status (PS1)
 * **Status:** PS1 assets will not be processed until PS2 game libraries are completed.
