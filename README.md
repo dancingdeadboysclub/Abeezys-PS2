@@ -1,4 +1,4 @@
-# High Quality Disc Icons Database
+# High Quality PS2 Disc Icons
 
 
 
