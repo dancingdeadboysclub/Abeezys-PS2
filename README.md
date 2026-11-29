@@ -8,7 +8,7 @@ Remote repository containing PlayStation 2 disc icon assets.
 
 ## Progress Status (PS2)
 * **NTSC-U:** 1818 
-* **PAL (EU):** 124
+* **PAL (EU):** 234
 * **NTSC-J (JP):** 1
 
 ## Progress Status (PS1)
