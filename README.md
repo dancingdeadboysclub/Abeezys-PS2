@@ -14,7 +14,7 @@ I couldn't find anything else online, so I just "made" this up. I don't plan on 
 * **NTSC-J (JP):** 1
 
 ## Progress Status (PS1)
-* **Status:** PS1 assets will not be processed until PS2 game libraries are completed.
+* **Status:** PS1 assets on hold.
 
 ## Specifications
 * **Resolution:** 256x256 pixels.
