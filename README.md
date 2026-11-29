@@ -3,8 +3,7 @@
 Remote repository containing PlayStation 2 disc icon assets.
 
 ## Scope & Contributions
-* **Included:** Official commercial games only.
-* **Excluded:** Demos, betas, homebrew, and hacks.
+* **Included:** Official commercial games.
 * **Contributions:** Open an issue to submit missing assets or report discrepancies.
 
 ## Progress Status (PS2)
