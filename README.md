@@ -10,7 +10,7 @@ I couldn't find anything else online, so I just "made" this up.
 
 ## Progress Status (PS2)
 * **NTSC-U:** 1818 
-* **PAL (EU):** 1069
+* **PAL (EU):** 1081
 * **NTSC-J (JP):** 1
 
 ## Progress Status (PS1)
