@@ -19,5 +19,5 @@ Remote repository containing PlayStation 2 disc icon assets.
 * **Processing:** Standardized dimensions optimized for sharper rendering in PS2 game loaders.
 
 ## Data Sources
-* **ABeezy's Sony PlayStation 2 Disc Fronts 2.0.0:** Source used for the NTSC-U/C library.
+* **ABeezy's Sony PlayStation 2 Disc Fronts 2.0.0:** Source used for the NTSC-U library.
 * **ScreenScraper (screenscraper.fr):** Source used for PAL (EU) and NTSC-J (JP) libraries.
