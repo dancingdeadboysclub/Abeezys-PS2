@@ -1,4 +1,4 @@
-# High Quality PS2 Disc Icons
+# PS2 Disc Icons
 
 Remote repository containing PlayStation 2 disc icon assets.
 
