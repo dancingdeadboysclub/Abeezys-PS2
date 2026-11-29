@@ -1,6 +1,6 @@
 # PS2 Disc Icons
 
-Remote repository containing PlayStation 2 disc icon assets.
+Remote repository containing PlayStation 2 disc icon assets. So I can use it on my personal OPL Art Downloader.
 
 ## Scope & Contributions
 * **Included:** Official commercial games.
