@@ -14,7 +14,7 @@ I'd recommend you compress the pictures down to 128x128 if you plan on having a 
 * **NTSC-J (JP):** 3
 
 ## Progress Status (PS1)
-* **Status:** PS1 assets on hold.
+* **Status:** PS1 assets on hold. Not planned.
 
 ## Specifications
 * **Resolution:** 256x256 pixels.
