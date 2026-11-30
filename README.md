@@ -10,7 +10,7 @@ I'd recommend you compress the pictures down to 128x128 if you plan on having a 
 
 ## Progress Status (PS2)
 * **NTSC-U:** 1818 
-* **PAL (EU):** 2362 
+* **PAL (EU):** 1414
 * **NTSC-J (JP):** 1
 
 ## Progress Status (PS1)
