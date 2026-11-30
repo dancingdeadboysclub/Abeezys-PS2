@@ -2,7 +2,7 @@
 
 Remote repository containing PlayStation 2 disc icon assets. So I can use it on my personal OPL Art Downloader.
 
-I'd recommend you compress the pictures down to 128x128 if you plan on having balance between speed and quality.
+I'd recommend you compress the pictures down to 128x128 if you plan on having a balance between speed and quality.
 
 ## Scope & Contributions
 * **Included:** Official commercial games.
