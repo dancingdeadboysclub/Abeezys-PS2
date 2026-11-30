@@ -2,6 +2,8 @@
 
 Remote repository containing PlayStation 2 disc icon assets. So I can use it on my personal OPL Art Downloader.
 
+I'd recommend you compress the pictures down to 128x128 if you plan on having balance between speed and quality.
+
 I couldn't find anything else online, so I just "made" this up. I don't plan on covering everything. Just enough games.
 
 ## Scope & Contributions
@@ -10,7 +12,7 @@ I couldn't find anything else online, so I just "made" this up. I don't plan on 
 
 ## Progress Status (PS2)
 * **NTSC-U:** 1818 
-* **PAL (EU):** 1081
+* **PAL (EU):** 2362 
 * **NTSC-J (JP):** 1
 
 ## Progress Status (PS1)
