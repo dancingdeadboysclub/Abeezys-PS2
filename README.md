@@ -4,8 +4,6 @@ Remote repository containing PlayStation 2 disc icon assets. So I can use it on 
 
 I'd recommend you compress the pictures down to 128x128 if you plan on having balance between speed and quality.
 
-I couldn't find anything else online, so I just "made" this up. I don't plan on covering everything. Just enough games.
-
 ## Scope & Contributions
 * **Included:** Official commercial games.
 * **Contributions:** Open an issue to submit missing assets or report discrepancies.
